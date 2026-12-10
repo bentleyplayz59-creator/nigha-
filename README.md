@@ -1,5 +1,21 @@
 # Bentley Makeover
 
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BentleyPlayz-Creator-8B5CF6?style=for-the-badge" alt="BentleyPlayz Creator" />
+  <img src="https://img.shields.io/badge/Stardew%20Valley-1.6-2EA44F?style=for-the-badge" alt="Stardew Valley 1.6" />
+  <img src="https://img.shields.io/badge/SMAPI-4.x-2563EB?style=for-the-badge" alt="SMAPI 4.x" />
+  <img src="https://img.shields.io/github/actions/workflow/status/bentleyplayz59-creator/nigha-/main.yml?branch=main&style=for-the-badge&label=build" alt="Build status" />
+</p>
+
+<p align="center">
+  <a href="https://nightly.link/bentleyplayz59-creator/nigha-/workflows/main/main/BentleyMakeover%201.0.0.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Experimental%20Build-16A34A?style=for-the-badge&logo=githubactions" alt="Download latest experimental artifact" /></a>
+  <a href="https://github.com/bentleyplayz59-creator/nigha-/releases"><img src="https://img.shields.io/badge/RELEASES-GitHub-7C3AED?style=for-the-badge&logo=github" alt="GitHub Releases" /></a>
+  <a href="https://discord.gg/g88sJZpdq9">Discord Support</a>
+</p>
+
+> **Template/experimental status:** The manifest still uses placeholder author and UniqueID values. Replace those with a unique identity before publishing this as an official mod. Do not install this alongside another copy with the same Bentley Makeover name until its identity is corrected.
+
 A standalone SMAPI mod for **Stardew Valley 1.6+** that transforms your farmer into a custom aesthetic configuration using a single console command.
 
 ## Features

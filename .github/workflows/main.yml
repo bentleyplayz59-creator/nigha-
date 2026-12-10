@@ -3,9 +3,13 @@ name: Build Bentley Makeover
 on:
   push:
     branches: [ main, master ]
+    tags: [ "v*" ]
   pull_request:
     branches: [ main, master ]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -26,3 +30,14 @@ jobs:
         with:
           path: _releases
           create_attestations: false
+
+      - name: Publish experimental GitHub Release
+        if: success() && startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Bentley Makeover ${{ github.ref_name }}
+          body: |
+            Experimental Bentley Makeover build. The manifest still contains placeholder author/UniqueID values; correct those before treating this as an official release.
+          files: _releases/*.zip
+          prerelease: true
+          fail_on_unmatched_files: true
